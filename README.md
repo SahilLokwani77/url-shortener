@@ -69,7 +69,7 @@ Open http://localhost:3000
 
 ### Without Docker
 
-You need Node.js 18+ and a running Redis (`redis://localhost:6379`).
+You need Node.js 22+ and a running Redis (`redis://localhost:6379`).
 
 ```bash
 git clone https://github.com/SahilLokwani77/url-shortener.git
